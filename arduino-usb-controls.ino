@@ -3,7 +3,7 @@
 #define PIN_KEYS1 A0
 #define PIN_KEYS2 A1
 #define FIRST_DELAY 400
-#define NEXT_DELAY 200
+#define NEXT_DELAY 100
 #define MIN_NONE 100
 #define LONG_PRESS 2000
 
